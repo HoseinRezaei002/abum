@@ -1,0 +1,42 @@
+nav{background-color: black;
+color: white;
+margin: 0px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+font-size: 30px;}
+#superHero{background-color: rgb(255, 254, 245);
+text-align: center;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+padding-top: 40px;}
+#superPara{font-size: 20px;}
+#rightButton{background-color: rgb(25, 25, 243);
+border: 1px;
+border-radius: 3px;
+padding-bottom: 4px ;
+   padding-top:4px ; }
+#leftbutton{background-color: rgb(176, 176, 176);
+border: 1px;
+border-radius: 3px;
+padding-bottom: 4px ;
+   padding-top:4px ;}
+button{margin-inline: 6px;}
+.col-md-3{border: 2px solid rgb(217, 216, 216);
+margin: 3px;
+margin-inline: 50px;
+margin-top: 50px;
+margin-bottom: 20px;
+}
+#catolog{padding: 20px;
+padding-top: 30px;
+background-color: whitesmoke;}
+.picBox{text-align: center;
+background-color: gray;
+padding-top: 60px;
+padding-bottom: 60px;
+color: white;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+font-size: 30px;}
+.boxButtom{
+    margin-top: 60px;
+    margin-inline: 2px;
+}
+span{float: right;}
